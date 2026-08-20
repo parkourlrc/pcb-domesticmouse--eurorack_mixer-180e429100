@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "kicad": {
+      "source": "aklofas/kicad-happy",
+      "sourceType": "github",
+      "skillPath": "skills/kicad/SKILL.md",
+      "computedHash": "af582bc32f03f7709407cfb4b9f5c8fbbf00a4826ab7a15ff80e71b656b42edc"
+    }
+  }
+}
